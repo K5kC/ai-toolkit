@@ -29,6 +29,8 @@ if not os.getenv("ANTHROPIC_API_KEY"):
 
 # Optional: set ANTHROPIC_BASE_URL to route through a gateway such as Vocareum.
 # Leave it unset to call Anthropic directly.
+MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")  # gateways may allow only some models
+
 client = anthropic.Anthropic(base_url=os.getenv("ANTHROPIC_BASE_URL") or None)
 history = []
 
@@ -45,7 +47,7 @@ for turn, question in enumerate(
     history.append({"role": "user", "content": question})
 
     reply = client.messages.create(
-        model="claude-sonnet-5-5",
+        model=MODEL,
         max_tokens=4000,
         system="You are a concise cooking assistant.",
         messages=history,  # the whole conversation, every time
