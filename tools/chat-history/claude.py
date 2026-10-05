@@ -27,7 +27,9 @@ if not os.getenv("ANTHROPIC_API_KEY"):
         "  3. run this from the tools/chat-history folder so .env is found"
     )
 
-client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY from the environment
+# Optional: set ANTHROPIC_BASE_URL to route through a gateway such as Vocareum.
+# Leave it unset to call Anthropic directly.
+client = anthropic.Anthropic(base_url=os.getenv("ANTHROPIC_BASE_URL") or None)
 history = []
 
 print("turn  input_tokens  output_tokens  stop_reason")
