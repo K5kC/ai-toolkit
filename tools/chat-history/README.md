@@ -30,7 +30,7 @@ roughly flat, and `stop_reason` is `end_turn`. Exact numbers vary by run.
 ## Using a Vocareum (or other gateway) key
 
 Put the Vocareum key in `ANTHROPIC_API_KEY` and uncomment `ANTHROPIC_BASE_URL`
-in `.env` with the endpoint Vocareum gives you. `claude.py` passes it to the
+in `.env` (Vocareum: `https://claude.vocareum.com`, key starts with `voc-`). `claude.py` passes it to the
 client; with it unset, the script calls Anthropic directly. Model names must be
 ones your gateway allows.
 
