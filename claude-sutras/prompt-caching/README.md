@@ -2,13 +2,14 @@
 
 Companion code for the "Prompt Caching - How Claude Reuses Context Efficiently" episode.
 
-A sample `rental_agreement.txt` (a made-up lease, about 3.5K tokens) is included. Swap in any longer plain-text document (the video uses about 12K tokens); it must be above the model's
-minimum cacheable prefix. Then:
+A sample `rental_agreement.txt` (a made-up lease, about 5K tokens) is included. Swap in any longer plain-text document (it must be above the model's
+minimum cacheable prefix). Then:
 
     cp .env.example .env        # paste your own Anthropic key into .env
     uv run cache_demo.py
 
-Expected shape: call 1 prints a large `write` and a small `new`; call 2 prints a large
+Example run: `write=5182 read=0 new=14`, then `write=0 read=5182 new=11`. Call 1 writes the
+agreement to the cache; call 2 reads it back. In short: call 1 prints a large `write`; call 2 prints a large
 `read`, `write=0` and a small `new`.
 
 ## Using a Vocareum (or other gateway) key

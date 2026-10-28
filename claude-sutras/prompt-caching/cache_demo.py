@@ -32,7 +32,7 @@ MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")  # gateways may allow onl
 
 client = anthropic.Anthropic(base_url=os.getenv("ANTHROPIC_BASE_URL") or None)
 
-agreement = open("rental_agreement.txt").read()  # sample is about 3.5K tokens
+agreement = open("rental_agreement.txt").read()  # sample is about 5K tokens
 
 
 def ask(question):
