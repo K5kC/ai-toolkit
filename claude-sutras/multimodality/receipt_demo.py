@@ -27,10 +27,11 @@ if not os.getenv("ANTHROPIC_API_KEY"):
         "  3. run this from the claude-sutras/multimodality folder so .env is found"
     )
 
-MODEL = "claude-sonnet-5-5"
+# Optional: set ANTHROPIC_BASE_URL to route through a gateway such as Vocareum.
+# Leave it unset to call Anthropic directly with your own key.
+MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")  # gateways may allow only some models
 
-client = anthropic.Anthropic()  # your own Anthropic key, read from ANTHROPIC_API_KEY
-# client = anthropic.Anthropic(base_url="https://claude.vocareum.com")  # Vocareum key: swap this line in
+client = anthropic.Anthropic(base_url=os.getenv("ANTHROPIC_BASE_URL") or None)
 
 with open("receipt.jpg", "rb") as f:
     photo = base64.standard_b64encode(f.read()).decode("utf-8")
