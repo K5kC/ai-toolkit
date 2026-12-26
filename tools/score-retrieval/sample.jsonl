@@ -1,0 +1,5 @@
+{"question": "How long do I have to return something?", "relevant": ["returns"], "retrieved": ["returns", "refunds", "sale items"]}
+{"question": "When is my money paid back?", "relevant": ["refunds"], "retrieved": ["returns", "refunds", "delivery"]}
+{"question": "Can I get a refund on a sale kettle?", "relevant": ["sale items", "refunds"], "retrieved": ["product code", "sale items", "returns"]}
+{"question": "Which filter fits the KT-410?", "relevant": ["product code"], "retrieved": ["delivery", "returns", "opening hours"]}
+{"question": "Do you offer gift wrapping?", "relevant": [], "retrieved": ["delivery", "sale items", "returns"]}
