@@ -12,6 +12,7 @@ Grab copy-paste system prompts for ChatGPT, Claude, and Gemini. No setup, no flu
 |---|---|
 | [system-prompts/](system-prompts/) | Drop-in system prompts by use case, plus a template to write your own |
 | [tools/](tools/) | Short, runnable code examples — one folder per topic |
+| [templates/](templates/) | Files to copy into your own project and fill in |
 
 More coming: `agents/`, `workflows/`
 
