@@ -1,0 +1,4 @@
+[
+  {"tool": "Read", "input": {"file_path": "orders.csv"}},
+  "Order A100 has shipped."
+]
