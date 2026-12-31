@@ -1,0 +1,17 @@
+[
+  {
+    "question": "A customer writes: 'My kettle leaks.' Write a two-sentence reply.",
+    "model-a": "I'm sorry your kettle leaks. Please send us a photo and your order number, and we'll replace it.",
+    "model-b": "Thank you for contacting us regarding your kettle. We value your feedback and will look into this matter."
+  },
+  {
+    "question": "Say in one line what 'returns are free for 30 days' means.",
+    "model-a": "You can send an item back at no cost within 30 days.",
+    "model-b": "Free returns, up to 30 days."
+  },
+  {
+    "question": "Is 'A1O0' a valid order number? Ours look like A100.",
+    "model-a": "Yes, that looks fine.",
+    "model-b": "Probably not: the third character is the letter O, not a zero."
+  }
+]

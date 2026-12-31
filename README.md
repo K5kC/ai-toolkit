@@ -29,6 +29,8 @@ Grab copy-paste system prompts for ChatGPT, Claude, and Gemini. No setup, no flu
 | [check-finetune-data](tools/check-finetune-data/) | Find mistakes in your training file |
 | [score-retrieval](tools/score-retrieval/) | Find the questions your RAG search gets wrong |
 | [compare-chunking](tools/compare-chunking/) | See which way of cutting a document finds whole answers |
+| [blind-test](tools/blind-test/) | Compare two models without knowing which answer is whose |
+| [handle-refusals](tools/handle-refusals/) | Notice when Claude's API declines a request |
 | [prompt-caching](claude-sutras/prompt-caching/) | Send a long text once and reuse it |
 | [multimodality](claude-sutras/multimodality/) | Let Claude read a photo of a receipt |
 
@@ -42,6 +44,7 @@ Grab copy-paste system prompts for ChatGPT, Claude, and Gemini. No setup, no flu
 | [mcp-starter](tools/mcp-starter/) | A small MCP server to copy and fill, an agent that uses it, and a sign-in example |
 | [check-mcp-server](tools/check-mcp-server/) | See what an MCP server tells your model, and when it changes |
 | [fake-claude-api](tools/fake-claude-api/) | Test an agent without a key or a bill |
+| [use-a-screen](tools/use-a-screen/) | Watch a model fill in a form by looking and clicking |
 | [protect-old-files](tools/protect-old-files/) | Stop Claude Code from changing old files |
 
 **Speech, pictures and machine learning**
