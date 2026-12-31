@@ -28,6 +28,7 @@ Grab copy-paste system prompts for ChatGPT, Claude, and Gemini. No setup, no flu
 | [think-first](tools/think-first/) | Compare a quick answer, steps and thinking first |
 | [check-finetune-data](tools/check-finetune-data/) | Find mistakes in your training file |
 | [score-retrieval](tools/score-retrieval/) | Find the questions your RAG search gets wrong |
+| [compare-chunking](tools/compare-chunking/) | See which way of cutting a document finds whole answers |
 | [prompt-caching](claude-sutras/prompt-caching/) | Send a long text once and reuse it |
 | [multimodality](claude-sutras/multimodality/) | Let Claude read a photo of a receipt |
 
@@ -36,6 +37,8 @@ Grab copy-paste system prompts for ChatGPT, Claude, and Gemini. No setup, no flu
 | Tool | What you can do |
 |---|---|
 | [approve-tool-calls](tools/approve-tool-calls/) | Make your agent ask before it does something risky |
+| [agent-memory](tools/agent-memory/) | Give your agent a memory that lasts longer than one chat |
+| [score-agent](tools/score-agent/) | Run your agent many times and check what it really did |
 | [mcp-starter](tools/mcp-starter/) | A small MCP server to copy and fill |
 | [check-mcp-server](tools/check-mcp-server/) | See what an MCP server tells your model, and when it changes |
 | [fake-claude-api](tools/fake-claude-api/) | Test an agent without a key or a bill |
@@ -48,6 +51,8 @@ Grab copy-paste system prompts for ChatGPT, Claude, and Gemini. No setup, no flu
 | [speech-to-text](tools/speech-to-text/) | Turn speech into text, and see what noise does |
 | [ask-a-picture](tools/ask-a-picture/) | Ask a small model about a picture |
 | [check-fairness](tools/check-fairness/) | See whether a model treats groups alike |
+| [check-drift](tools/check-drift/) | See whether new data still looks like the training data |
+| [explain-prediction](tools/explain-prediction/) | See why a model gave an answer, and what would change it |
 | [gradient-descent](tools/gradient-descent/) | Change the learning rate and watch training |
 
 **Deep learning** has its own repo:

@@ -1,0 +1,1501 @@
+income,debt,years_in_job,shoe_size,job,paid
+2900,1150,6,44,shop,no
+2700,20,12,44,shop,yes
+3040,1270,7,45,shop,no
+2010,330,10,45,office,yes
+2780,460,7,39,office,no
+1830,1340,3,36,office,no
+2550,290,14,41,office,no
+2050,1010,9,41,office,no
+2150,80,0,41,office,no
+1620,860,14,43,own business,no
+3980,1160,4,36,shop,no
+3410,850,0,39,own business,no
+1470,1490,4,42,shop,no
+2520,890,11,44,shop,no
+2460,630,6,40,own business,yes
+2450,440,10,36,own business,yes
+1840,950,1,38,shop,no
+3600,1080,9,37,shop,yes
+2680,610,14,42,shop,no
+3370,1430,10,41,own business,no
+3420,1030,2,36,office,no
+4100,910,5,36,own business,yes
+1550,430,13,38,own business,no
+4390,1480,0,43,office,no
+4020,360,4,39,shop,no
+3460,740,6,46,own business,yes
+4910,690,0,36,shop,yes
+3160,710,13,45,office,yes
+3660,540,5,39,own business,no
+2410,1070,8,43,own business,no
+3910,1220,2,45,own business,no
+3130,200,4,46,office,yes
+2640,60,9,38,office,no
+4690,670,3,43,own business,yes
+2760,1500,15,36,office,no
+3010,1000,8,43,shop,no
+2840,910,8,40,office,no
+2400,670,13,36,office,no
+3430,1200,7,38,shop,no
+3590,100,0,38,shop,yes
+3280,930,11,46,shop,yes
+1110,1220,1,43,office,no
+3810,540,3,40,office,yes
+2720,680,7,44,office,no
+2030,450,2,43,office,no
+3480,680,12,46,own business,yes
+3450,990,9,45,shop,yes
+2170,0,10,44,shop,yes
+4980,60,6,37,office,yes
+2030,780,10,38,shop,no
+1610,300,0,43,own business,no
+2080,330,12,39,shop,yes
+4140,660,3,46,shop,yes
+2860,830,3,44,own business,no
+2700,1110,5,46,own business,no
+2950,300,8,41,own business,no
+2520,1300,15,36,shop,no
+2450,1270,6,38,own business,no
+2490,870,4,39,own business,no
+3570,200,13,39,shop,yes
+3820,650,14,45,own business,yes
+2160,100,15,39,own business,yes
+3190,1450,2,45,own business,no
+3630,230,13,41,shop,yes
+2130,1320,12,38,own business,no
+2600,790,9,46,office,no
+2170,470,7,44,shop,no
+1970,120,14,40,own business,yes
+3080,850,5,42,own business,no
+2410,590,1,38,shop,no
+3500,180,3,43,shop,yes
+2980,120,9,40,office,yes
+3330,700,0,36,shop,yes
+2770,200,14,44,shop,yes
+2490,400,14,39,own business,yes
+2930,1470,10,36,own business,no
+3000,1060,3,40,office,no
+2440,1080,9,44,own business,no
+3340,1460,2,44,shop,no
+3600,280,8,45,shop,yes
+3130,1350,2,41,own business,no
+4370,120,1,39,shop,yes
+2490,1020,14,36,office,no
+3420,410,2,46,office,yes
+2670,1260,6,40,own business,no
+3190,1360,12,45,shop,no
+2340,790,4,36,shop,no
+3890,590,3,46,shop,yes
+3140,540,12,44,own business,yes
+3950,1410,12,46,shop,no
+1990,1290,0,45,office,no
+2610,1310,1,39,own business,no
+2290,1010,9,36,office,no
+2570,30,12,46,office,yes
+2450,650,10,39,own business,yes
+2900,1380,7,38,shop,no
+2990,140,6,45,office,yes
+2970,540,12,42,office,yes
+2560,1360,1,42,shop,no
+3150,420,0,42,own business,no
+3700,1170,12,45,shop,yes
+2280,440,12,39,own business,no
+3000,630,5,37,office,no
+2940,270,6,45,office,yes
+3370,1320,15,38,own business,no
+2950,1400,15,36,own business,no
+2990,960,8,40,office,no
+2210,1330,4,46,office,no
+3020,550,10,44,own business,yes
+2260,1500,6,37,shop,no
+3410,1250,15,46,shop,no
+2920,1090,10,46,office,no
+3030,100,4,42,own business,yes
+2290,1350,11,36,shop,no
+3640,1250,12,41,own business,no
+3550,510,11,44,own business,yes
+3690,720,4,38,own business,yes
+4780,110,13,37,office,yes
+2960,450,2,44,own business,yes
+3960,590,14,37,office,yes
+2900,570,9,46,shop,no
+3320,1160,11,39,shop,no
+3290,1340,7,41,own business,no
+3210,630,8,37,office,yes
+3530,240,14,38,own business,yes
+2760,1360,11,36,office,yes
+3030,220,8,46,shop,yes
+3430,910,15,37,shop,yes
+4400,780,11,46,own business,yes
+2330,600,0,36,office,no
+1560,220,0,41,own business,no
+2610,920,12,46,own business,yes
+3070,1390,3,44,own business,no
+3140,360,6,46,office,yes
+3070,1420,0,37,own business,no
+3950,780,10,38,own business,yes
+3780,1070,7,43,office,yes
+2960,780,3,43,shop,no
+2620,250,3,38,shop,no
+2720,120,3,36,office,yes
+2710,50,9,45,shop,yes
+2820,70,12,40,shop,yes
+1740,670,0,36,own business,no
+2630,520,12,42,own business,no
+2660,1070,8,43,shop,no
+2850,600,10,44,shop,yes
+2800,730,1,39,shop,no
+3540,200,0,45,own business,yes
+2570,1080,6,44,office,no
+2650,460,7,36,shop,no
+3430,1150,0,45,office,no
+2810,1030,4,41,shop,no
+3170,960,13,42,own business,yes
+3540,20,0,44,shop,yes
+3340,1220,11,41,shop,no
+3200,930,3,38,own business,yes
+2840,910,10,42,shop,no
+3550,1250,10,38,own business,yes
+3140,320,10,45,office,yes
+2600,890,5,46,shop,no
+2880,1460,10,42,own business,no
+2030,1240,13,43,own business,no
+2230,1380,4,45,shop,no
+1490,790,11,37,shop,no
+2460,110,10,42,shop,yes
+4070,990,3,38,shop,yes
+2550,1240,3,40,office,no
+3630,430,13,42,own business,yes
+3000,690,11,41,office,yes
+2440,430,0,44,shop,no
+4070,270,5,45,office,yes
+3470,1280,5,46,own business,no
+1600,1020,8,46,own business,no
+3830,810,9,42,own business,yes
+2140,1240,0,43,own business,no
+2860,370,9,38,own business,no
+3530,1010,11,37,office,yes
+2760,1420,1,38,office,yes
+3900,1210,6,36,office,no
+3610,1050,11,46,own business,yes
+1740,1290,10,38,own business,no
+2620,510,15,45,own business,yes
+3230,540,9,38,own business,yes
+2540,10,11,42,own business,yes
+2830,1040,11,44,own business,yes
+3640,1290,9,41,office,no
+3250,630,12,45,office,yes
+2260,1330,4,38,own business,no
+3140,1240,10,43,office,no
+2510,1150,5,41,own business,no
+2030,550,2,40,own business,no
+2100,1180,0,43,own business,no
+3230,920,7,41,shop,yes
+2980,1430,4,38,office,no
+3000,210,10,46,shop,yes
+2080,1190,9,39,own business,no
+2850,660,6,45,shop,yes
+2170,380,8,39,own business,no
+2260,50,4,42,shop,yes
+2870,1390,1,36,own business,no
+1890,60,3,45,office,yes
+3540,1290,5,43,shop,no
+4990,570,11,37,office,yes
+3370,1340,8,38,office,no
+2170,470,9,40,own business,no
+2780,1000,8,45,own business,yes
+1760,550,5,38,office,no
+2700,500,2,46,own business,no
+3410,970,2,46,own business,no
+3470,1160,13,36,office,no
+2170,210,2,36,shop,no
+3240,130,13,44,shop,yes
+3930,360,2,37,shop,yes
+4400,220,13,39,shop,yes
+2440,360,2,45,office,no
+2310,1390,10,41,own business,no
+3040,1360,3,41,own business,no
+660,930,12,43,office,no
+2580,1360,14,38,own business,no
+2780,440,12,43,own business,yes
+2630,140,5,38,office,yes
+1730,550,7,43,shop,no
+2800,1320,12,44,shop,no
+2380,40,2,38,office,no
+3610,1310,5,41,own business,no
+2270,690,6,36,own business,no
+2770,1120,14,36,office,no
+2810,790,10,45,office,no
+3450,140,6,42,office,yes
+960,1100,11,40,own business,no
+2730,190,7,41,office,yes
+3610,1420,1,45,shop,no
+2710,770,5,43,own business,no
+1780,970,1,43,own business,no
+3260,20,12,41,office,yes
+3270,210,5,39,office,yes
+2780,1230,13,43,shop,no
+2070,90,15,39,own business,yes
+2410,60,6,43,shop,yes
+2750,130,2,40,office,yes
+2300,260,11,43,shop,no
+1460,1130,0,42,shop,no
+2380,1000,4,39,office,no
+2950,1190,3,42,shop,no
+2590,1140,6,41,own business,no
+2940,100,11,44,own business,yes
+3070,370,7,45,office,yes
+3720,1390,15,44,shop,yes
+4760,800,15,42,own business,yes
+3590,1060,0,39,office,no
+1880,1470,15,39,office,no
+870,1390,1,39,office,no
+2920,1390,2,41,office,no
+3060,620,12,41,own business,yes
+2070,800,5,37,office,no
+3220,100,6,38,office,yes
+2390,70,8,41,office,yes
+3320,800,2,41,office,no
+2740,350,10,36,own business,no
+3320,530,13,42,office,yes
+1610,370,1,46,own business,no
+2650,700,1,38,shop,no
+2880,1390,8,41,own business,no
+1860,350,7,42,shop,yes
+4510,120,6,39,own business,yes
+2570,1430,3,43,own business,no
+4110,960,12,45,office,yes
+2470,560,13,37,shop,yes
+2820,750,15,40,shop,yes
+3950,150,7,45,office,yes
+3240,470,10,36,shop,yes
+3150,60,15,41,shop,yes
+3210,230,14,44,shop,yes
+1910,710,10,39,own business,no
+2690,120,14,40,own business,yes
+2230,490,2,42,shop,no
+3160,890,4,44,own business,no
+2560,1290,7,37,own business,no
+2960,340,10,45,shop,yes
+2940,540,13,41,shop,yes
+2970,420,4,43,office,no
+2970,430,2,37,shop,no
+2480,1440,7,39,office,no
+2160,650,12,37,shop,no
+2470,1210,15,42,office,no
+3860,220,15,45,own business,yes
+3300,690,9,46,own business,no
+3470,700,4,42,office,no
+4100,930,13,37,own business,yes
+2060,1010,2,44,shop,no
+3410,590,4,43,office,no
+2140,300,10,37,own business,yes
+2730,1420,14,44,own business,no
+3390,560,1,36,office,no
+4290,190,13,43,shop,yes
+2370,810,12,41,own business,no
+2920,310,2,42,own business,no
+3920,1200,2,39,shop,no
+1810,1040,4,37,own business,no
+3290,900,9,36,own business,yes
+2750,20,13,42,office,yes
+2290,630,0,37,office,no
+3120,830,13,39,office,yes
+3480,1150,3,42,shop,no
+2270,510,12,43,office,yes
+3300,1400,11,36,office,no
+3140,670,1,42,office,no
+2010,130,9,46,shop,yes
+4240,650,10,42,shop,yes
+3870,1260,2,36,office,no
+2310,280,14,44,own business,yes
+2530,480,3,40,own business,no
+3620,1470,14,37,shop,yes
+2600,110,11,40,own business,yes
+1530,510,6,42,own business,no
+3840,660,15,38,office,yes
+3010,720,9,38,office,yes
+4530,820,4,43,own business,yes
+3290,1030,15,41,shop,yes
+3150,590,12,46,office,yes
+5300,50,11,46,shop,yes
+2860,510,0,39,shop,no
+2240,30,1,37,shop,yes
+3180,750,7,36,shop,no
+3910,1300,13,46,office,yes
+2070,130,14,39,shop,yes
+2270,610,3,37,shop,no
+3360,1370,9,37,own business,no
+440,1250,13,39,own business,no
+2130,1110,5,45,own business,no
+3640,1070,2,43,office,no
+2530,10,11,39,office,yes
+1700,650,14,41,own business,no
+4540,1330,9,42,office,yes
+1870,1080,9,40,shop,no
+2580,530,8,38,own business,yes
+2700,840,2,36,shop,no
+3070,930,13,36,own business,no
+2700,1300,15,38,office,no
+2940,820,12,41,shop,no
+3050,1280,10,40,shop,no
+2930,1110,7,44,shop,no
+3070,1500,14,43,shop,no
+1100,510,10,45,own business,no
+3350,770,9,45,own business,yes
+1880,950,9,39,office,no
+1270,20,1,37,office,no
+4110,810,5,36,office,yes
+1970,710,3,37,office,no
+3140,420,2,38,own business,yes
+2380,920,9,38,office,no
+2460,1080,8,41,own business,no
+3390,1010,10,39,office,yes
+2160,1360,5,45,own business,no
+3300,700,2,43,shop,no
+3300,1070,12,45,own business,yes
+3930,270,10,38,shop,yes
+2730,980,13,38,own business,no
+3840,200,10,45,own business,yes
+4380,1190,10,42,own business,yes
+4270,1220,11,45,shop,yes
+3470,210,4,42,own business,yes
+3360,1390,3,40,own business,no
+5280,730,7,40,office,yes
+4790,1370,4,38,shop,no
+2390,1300,14,42,office,no
+3740,530,2,42,office,yes
+3480,1090,6,46,own business,no
+3060,1320,9,41,office,no
+3120,1500,4,37,own business,no
+3390,380,5,43,own business,yes
+3750,1180,12,46,office,yes
+3180,580,9,38,own business,yes
+3270,100,15,41,shop,yes
+4110,420,11,40,own business,yes
+3250,240,9,43,own business,no
+3440,1080,10,46,shop,no
+3790,820,9,39,shop,yes
+4310,230,9,37,own business,yes
+3980,910,9,36,shop,no
+3300,240,5,42,own business,yes
+3170,860,9,38,office,yes
+2020,520,11,46,own business,no
+3230,1140,12,38,shop,yes
+2170,740,6,42,own business,no
+2180,1240,6,41,shop,no
+3520,530,7,37,office,yes
+2920,610,8,41,office,no
+3380,410,11,39,shop,yes
+2500,1040,1,42,own business,no
+3960,1390,11,43,office,no
+3120,110,8,41,shop,yes
+3950,880,14,46,shop,yes
+3540,800,13,45,office,no
+3130,1260,6,39,shop,no
+2620,720,1,45,own business,no
+3030,950,11,38,own business,no
+3660,450,14,45,own business,yes
+3560,930,0,41,shop,no
+2040,1230,2,42,shop,no
+3820,180,10,42,own business,yes
+2830,1010,7,46,office,no
+3650,180,8,42,own business,yes
+2440,1170,9,46,office,no
+3510,780,7,44,shop,no
+2360,910,15,36,own business,no
+3100,600,4,38,shop,yes
+2760,720,10,41,office,no
+2770,270,2,45,shop,yes
+2550,1230,9,37,shop,no
+2880,370,8,45,own business,yes
+1610,900,10,46,shop,no
+3700,1030,11,45,own business,no
+3770,440,5,38,own business,yes
+2650,180,13,40,office,yes
+1900,240,15,45,office,yes
+2480,210,0,43,shop,no
+3760,720,15,40,shop,yes
+3500,520,4,42,shop,yes
+2760,220,4,36,own business,yes
+3720,1340,5,44,office,no
+2170,390,0,40,office,no
+2510,0,10,39,own business,yes
+3380,470,3,43,shop,yes
+2920,390,10,39,own business,yes
+2530,590,0,42,office,no
+990,350,14,41,own business,no
+3540,510,13,41,own business,yes
+3260,830,11,43,office,yes
+1610,100,5,37,office,no
+3480,100,3,46,office,yes
+2990,380,14,46,shop,yes
+3220,660,10,44,own business,yes
+3760,790,8,43,own business,no
+2410,460,3,40,office,no
+3570,40,0,43,shop,yes
+3550,1330,10,41,shop,no
+3610,430,14,37,own business,yes
+4310,750,12,41,office,yes
+3530,140,3,45,own business,yes
+2550,210,8,37,own business,yes
+4440,1010,11,38,own business,yes
+2110,360,4,36,office,no
+2630,920,0,41,office,no
+2230,790,9,44,shop,no
+2920,800,0,36,office,no
+3870,1350,14,40,office,yes
+4040,710,5,42,office,yes
+3370,1370,11,41,office,no
+2510,900,8,43,own business,no
+2560,1110,11,45,own business,no
+2520,710,13,45,shop,yes
+3760,950,14,37,own business,yes
+2270,1350,15,43,shop,no
+3690,880,6,43,office,yes
+2970,1050,0,45,office,no
+3140,290,4,40,office,yes
+4210,120,3,39,own business,yes
+2620,1430,9,45,shop,no
+4330,270,9,46,office,yes
+1870,470,9,46,office,no
+2340,610,8,38,own business,no
+1740,1230,13,38,office,no
+2400,440,7,36,shop,no
+3470,240,13,40,own business,yes
+3590,640,13,44,shop,yes
+3250,1240,8,42,own business,no
+3210,70,12,44,own business,no
+2060,800,4,40,office,no
+1940,1060,7,45,office,no
+3240,700,10,39,office,yes
+4080,1310,3,38,shop,no
+2710,570,7,41,office,no
+1990,1060,0,45,office,no
+1770,250,11,46,own business,yes
+2460,200,5,42,own business,yes
+4260,950,2,45,own business,yes
+2830,650,12,36,shop,yes
+2170,810,8,37,shop,no
+2510,920,1,46,own business,no
+2610,420,1,38,shop,no
+3210,730,12,39,office,yes
+2470,1260,13,45,office,no
+2290,140,3,38,own business,yes
+2850,860,13,44,office,no
+3370,1240,14,40,own business,no
+3570,30,2,37,shop,yes
+3440,1070,1,44,shop,no
+2630,300,3,39,own business,yes
+1640,500,5,42,own business,no
+2360,10,3,36,shop,no
+3230,510,5,45,shop,yes
+1930,1250,12,46,own business,no
+3200,120,15,42,shop,yes
+2530,1380,12,42,shop,no
+2530,650,5,45,own business,no
+3900,740,2,46,own business,no
+3170,430,11,38,office,yes
+4100,1400,3,44,shop,yes
+2250,300,5,40,own business,no
+3900,1170,14,36,office,yes
+3730,790,7,41,shop,yes
+600,470,2,37,shop,no
+2930,1020,10,37,office,yes
+4230,1190,5,41,own business,yes
+3620,1320,8,43,own business,no
+2650,90,10,40,shop,yes
+2810,30,3,43,own business,no
+1960,410,9,46,office,no
+3170,490,2,39,shop,yes
+1570,400,3,42,office,no
+2190,280,15,41,shop,yes
+3900,420,12,45,office,yes
+2980,1100,9,46,own business,no
+2710,540,12,43,own business,yes
+2920,880,7,43,office,no
+5190,830,10,44,own business,yes
+3830,1220,6,42,own business,no
+2380,1000,15,41,office,no
+4330,1230,14,40,own business,yes
+2930,830,8,46,own business,no
+3590,70,3,41,own business,yes
+2530,540,10,43,own business,yes
+2250,410,3,46,office,no
+3640,310,0,43,shop,yes
+2380,970,11,43,own business,no
+2370,1240,0,45,own business,no
+3720,1160,5,44,office,no
+2070,460,1,43,shop,no
+1860,680,9,43,shop,no
+3440,440,6,39,own business,yes
+1430,550,3,36,shop,no
+2400,670,11,45,shop,no
+2710,1480,14,37,shop,no
+1920,120,14,41,shop,yes
+2110,610,13,36,office,yes
+3530,1370,11,39,own business,no
+3230,870,13,38,shop,yes
+2240,540,5,44,office,no
+3420,1140,0,36,office,no
+4220,1470,15,40,shop,yes
+1970,1130,0,44,own business,no
+3050,1370,6,38,office,no
+4580,850,1,46,own business,yes
+3490,450,13,40,office,yes
+3650,200,5,38,office,yes
+2840,1410,0,39,shop,no
+2360,290,5,37,own business,no
+3910,1190,0,41,office,no
+3520,890,13,40,own business,yes
+2960,610,6,37,office,no
+2630,460,13,41,own business,yes
+1600,20,15,45,office,yes
+3120,1360,13,44,own business,no
+2450,840,4,40,office,no
+2890,1150,7,40,shop,no
+3540,990,4,38,office,no
+3660,1340,8,45,own business,no
+3580,160,9,46,shop,yes
+4800,1040,6,46,own business,yes
+3930,1060,8,41,shop,yes
+2400,710,5,40,shop,no
+2350,290,5,43,shop,no
+4860,660,1,46,own business,yes
+2470,30,13,44,shop,yes
+2960,1080,12,40,own business,no
+4400,1480,11,45,office,yes
+4370,1270,9,44,shop,yes
+2960,740,15,38,office,yes
+3190,1070,8,43,own business,no
+1690,480,0,46,office,no
+2270,520,8,39,own business,yes
+2710,570,15,46,own business,yes
+3000,1170,2,36,office,no
+2740,530,4,44,office,yes
+3120,900,13,39,own business,no
+4750,1190,1,36,shop,yes
+3370,1400,10,37,shop,no
+3250,1050,6,41,own business,no
+3000,810,7,42,office,no
+2860,1220,4,44,office,no
+3990,580,5,36,shop,yes
+2210,700,4,37,own business,no
+2900,1280,1,43,office,no
+2120,90,8,39,shop,yes
+3070,1260,13,42,shop,no
+3100,1170,6,37,office,no
+3740,1460,9,41,shop,no
+3960,430,15,43,shop,yes
+3530,890,12,46,shop,yes
+4300,1340,2,40,office,no
+4270,30,13,44,shop,yes
+3250,1230,2,45,own business,no
+3300,1220,5,36,office,no
+1450,980,13,45,office,no
+3260,870,6,36,own business,yes
+3000,1440,15,42,office,no
+1650,590,14,42,own business,yes
+2650,590,4,45,shop,yes
+3770,550,1,44,own business,no
+2010,760,7,46,shop,no
+4030,1060,7,43,own business,no
+3380,660,2,37,shop,no
+2820,650,10,37,shop,yes
+2890,280,5,45,shop,no
+3660,820,2,43,office,no
+1850,320,8,43,office,no
+4630,930,5,45,own business,yes
+2350,1470,10,40,shop,no
+2390,670,4,42,shop,no
+3980,230,14,38,office,yes
+3630,1490,15,44,own business,no
+4060,590,10,39,own business,yes
+3840,750,0,40,shop,yes
+3300,1310,14,46,office,no
+1980,1060,3,37,own business,no
+2620,700,6,39,shop,no
+3160,1290,15,44,own business,no
+2990,370,13,43,office,yes
+1360,270,4,37,shop,no
+3840,980,12,46,own business,yes
+4380,570,3,37,office,yes
+4170,800,9,45,office,yes
+2190,1130,13,44,shop,no
+3350,710,15,44,own business,yes
+1300,1410,12,36,own business,no
+4350,220,6,42,own business,yes
+1450,1260,6,37,shop,no
+3330,1180,5,42,shop,yes
+3930,180,6,43,shop,yes
+4030,830,8,45,own business,no
+3280,1180,5,41,office,no
+1860,620,8,44,office,no
+2920,730,13,43,own business,no
+2790,1120,10,43,office,no
+3290,1290,2,39,office,no
+3790,590,11,45,own business,yes
+3530,1260,8,44,office,no
+4700,1220,5,46,own business,yes
+3530,180,5,43,own business,yes
+2690,1000,8,42,office,no
+4300,1240,0,41,shop,no
+2750,1260,11,42,office,no
+3230,630,14,37,shop,no
+3140,320,3,46,shop,yes
+1170,260,5,39,own business,no
+3220,1280,13,44,own business,no
+3230,500,8,38,office,yes
+2830,1210,9,38,office,no
+2890,910,5,42,own business,no
+1970,330,13,40,office,yes
+3070,630,2,45,office,no
+4200,1210,5,39,shop,no
+2860,1310,8,38,office,no
+2580,530,5,40,own business,no
+2510,1170,7,46,own business,no
+4610,90,8,36,office,yes
+1920,790,11,42,shop,no
+3680,210,2,42,shop,yes
+3090,1440,12,44,office,no
+4540,1050,11,36,shop,yes
+4050,530,10,43,own business,yes
+2930,1440,1,37,shop,no
+1770,150,1,39,office,no
+4140,670,2,43,office,yes
+4170,460,3,46,shop,yes
+2120,1490,14,42,shop,no
+3600,130,2,46,office,yes
+2360,790,3,39,shop,no
+2380,330,0,40,office,no
+1710,1040,6,46,shop,no
+3750,710,11,44,own business,yes
+3220,1280,7,41,office,no
+3400,1070,5,44,own business,no
+4160,1140,13,43,office,yes
+3530,470,8,42,shop,yes
+3470,230,12,41,own business,yes
+3600,580,7,41,office,yes
+2150,60,11,45,own business,yes
+2970,370,6,40,shop,no
+2030,920,10,40,shop,no
+2280,300,14,42,office,yes
+2930,60,2,46,office,yes
+3850,850,8,39,own business,yes
+4650,1170,3,42,shop,no
+2130,280,2,38,own business,yes
+3140,1380,8,41,own business,no
+2940,510,1,42,shop,yes
+3420,800,8,42,own business,yes
+3470,950,7,36,shop,yes
+3290,820,12,37,office,yes
+2230,870,1,41,office,no
+3320,160,9,43,shop,yes
+3710,750,9,45,office,yes
+2590,1120,14,39,office,no
+4580,210,8,36,shop,yes
+2810,1390,14,42,shop,no
+2490,100,13,45,shop,yes
+3240,1170,9,40,shop,no
+2790,580,10,46,own business,yes
+1910,440,5,37,own business,no
+2980,1270,14,37,own business,no
+4280,1230,1,39,office,no
+4600,910,10,36,office,yes
+2550,570,14,38,shop,no
+3720,1180,13,36,shop,no
+3110,230,1,40,own business,no
+3230,600,8,42,own business,yes
+4010,630,1,38,own business,yes
+3680,240,7,40,office,yes
+3120,600,3,46,office,no
+2260,550,12,43,office,yes
+2100,220,7,36,office,no
+2950,220,13,38,own business,yes
+3260,1450,7,41,shop,no
+3400,100,8,43,own business,yes
+3630,190,10,38,office,yes
+3780,1450,14,40,shop,no
+1080,1430,8,41,office,no
+3720,500,8,46,office,yes
+2160,150,6,44,own business,yes
+3890,910,11,43,own business,yes
+3270,660,8,44,office,yes
+3500,1430,4,42,shop,no
+2570,190,2,46,own business,no
+3230,1170,13,41,shop,yes
+1510,40,9,44,own business,no
+3880,310,1,40,office,yes
+2740,450,11,36,office,yes
+930,250,10,37,office,no
+3850,1190,5,42,shop,yes
+4340,260,13,44,office,yes
+2300,690,2,37,office,no
+3970,190,2,43,shop,yes
+2400,1160,15,37,shop,yes
+1190,1010,2,38,office,no
+2710,70,0,38,shop,yes
+3260,270,0,36,own business,no
+3110,940,11,37,own business,yes
+3080,630,6,37,office,no
+3240,450,9,42,own business,yes
+3170,940,5,36,shop,no
+2830,1330,7,45,shop,no
+2520,700,14,46,shop,yes
+2790,330,14,42,own business,yes
+2720,800,14,42,office,no
+2760,890,6,38,shop,yes
+2120,310,10,40,own business,no
+2570,1100,1,41,shop,no
+3070,810,10,40,shop,yes
+3250,990,12,43,office,yes
+2950,680,14,45,own business,yes
+2850,660,10,37,office,yes
+3430,320,10,41,office,yes
+3650,1340,3,37,office,no
+3540,300,2,46,shop,yes
+1600,370,6,39,shop,no
+2640,550,3,43,shop,no
+3560,1460,3,41,own business,no
+3410,830,5,38,shop,no
+3540,220,2,44,own business,no
+3250,1260,13,45,office,no
+2320,440,6,42,office,no
+3980,30,14,44,office,yes
+1910,1100,4,41,shop,no
+3790,1440,11,38,own business,yes
+2990,1340,1,41,office,no
+1820,60,12,42,office,no
+2680,690,12,46,shop,no
+3960,290,1,41,own business,yes
+2530,450,13,36,office,no
+2030,280,9,37,own business,yes
+2770,1180,15,41,own business,yes
+2350,420,9,41,shop,yes
+2000,1450,10,41,office,no
+3350,790,4,45,shop,no
+3640,860,0,42,own business,no
+2560,1180,15,45,own business,no
+3420,1020,1,38,office,no
+2690,1290,0,45,own business,no
+2920,190,10,37,shop,yes
+3100,740,5,46,own business,no
+4190,820,4,42,own business,yes
+3410,160,12,46,own business,yes
+2200,1100,0,43,own business,no
+3410,680,5,44,own business,yes
+2820,930,5,46,shop,no
+2630,1300,1,46,own business,no
+2330,1060,0,39,shop,no
+2980,1160,10,37,own business,no
+2950,440,5,40,office,no
+2680,670,6,40,office,no
+1890,1380,5,38,shop,no
+1630,580,4,37,own business,no
+3100,710,0,40,own business,no
+3140,200,1,40,office,no
+4750,1000,15,37,own business,yes
+2860,340,15,36,shop,yes
+3820,250,11,42,own business,yes
+3960,1300,11,36,shop,yes
+2950,270,11,46,own business,yes
+3060,880,14,41,office,yes
+2660,400,4,38,shop,no
+4420,730,14,40,own business,yes
+1790,1380,2,44,own business,no
+2970,1160,4,44,office,no
+4110,1150,14,44,office,yes
+2910,140,1,38,office,yes
+2540,160,1,39,own business,no
+3190,1160,14,37,office,no
+3420,720,2,43,shop,no
+3450,1270,10,37,own business,no
+3230,560,13,40,own business,yes
+3600,940,4,43,office,no
+3760,400,14,41,shop,yes
+2110,600,5,37,own business,no
+2700,750,6,39,shop,no
+3700,260,7,39,office,yes
+3390,580,13,39,own business,yes
+3190,530,9,43,shop,yes
+3540,360,0,41,own business,no
+3760,1140,1,41,own business,yes
+2310,910,3,42,shop,no
+2020,650,3,38,own business,no
+2080,860,14,38,own business,yes
+4490,670,2,41,own business,yes
+2160,500,0,39,shop,no
+2810,330,14,37,shop,yes
+2850,1050,12,38,own business,no
+3820,20,7,39,own business,yes
+1610,150,9,46,shop,yes
+2970,850,12,44,own business,yes
+3970,430,5,37,office,yes
+3890,430,11,45,own business,yes
+3330,1150,3,44,office,no
+2790,1490,3,46,own business,no
+4410,800,11,39,shop,yes
+1660,0,9,40,shop,yes
+3780,900,8,41,office,yes
+3410,1130,2,38,shop,no
+3470,270,5,44,office,yes
+3210,360,4,36,shop,no
+3160,310,6,40,own business,yes
+3740,1180,11,42,office,yes
+2080,1400,13,37,office,no
+2000,1200,4,39,own business,no
+3130,580,12,39,office,no
+3040,1170,11,36,office,no
+3130,820,1,45,office,no
+4270,610,3,41,shop,yes
+2540,680,13,37,shop,no
+3600,200,13,37,shop,yes
+3310,1460,3,41,office,no
+4890,1240,10,37,own business,yes
+1880,310,13,41,office,yes
+2560,970,12,36,own business,yes
+2630,160,12,37,own business,yes
+4060,140,13,46,office,yes
+2340,220,2,45,office,no
+4330,860,8,42,shop,yes
+4280,480,9,38,office,yes
+3690,1250,4,37,shop,no
+3350,910,12,36,shop,no
+1760,1280,7,37,shop,no
+3150,1440,2,37,own business,no
+1860,170,0,46,own business,no
+2710,490,5,44,office,no
+3160,600,7,36,shop,yes
+2750,550,12,40,own business,yes
+3760,360,6,42,own business,yes
+2900,1060,9,43,own business,no
+1760,270,0,36,shop,no
+2150,1060,13,37,shop,no
+1980,580,1,40,shop,no
+2750,790,13,39,shop,yes
+4000,980,10,46,office,yes
+3400,970,6,44,shop,no
+3270,360,0,40,office,no
+1970,700,11,43,shop,no
+4900,510,6,40,own business,yes
+2980,1470,4,45,own business,no
+4930,940,4,36,own business,yes
+2310,500,5,44,office,no
+2550,370,0,36,office,no
+5080,20,8,42,shop,yes
+2140,120,1,42,own business,yes
+3330,1220,14,43,office,no
+2730,360,13,46,own business,yes
+2350,960,9,36,office,no
+4730,1430,11,45,shop,yes
+2200,180,11,42,office,yes
+3720,1400,4,43,own business,no
+3880,280,9,42,own business,yes
+2190,1330,11,46,shop,no
+1480,1090,14,42,own business,no
+1580,1230,2,40,shop,no
+2360,530,2,42,own business,no
+3180,430,11,46,office,yes
+3270,890,0,38,office,no
+2850,930,1,41,office,no
+2920,1290,1,46,shop,no
+3780,180,9,36,own business,yes
+3610,610,10,38,own business,yes
+3300,340,15,41,own business,yes
+2510,540,3,41,office,yes
+3620,400,15,46,own business,yes
+3140,180,15,40,office,yes
+2400,460,1,40,shop,no
+2540,1490,4,41,shop,no
+3980,1040,9,46,shop,yes
+4480,890,1,38,shop,yes
+2580,1200,7,40,shop,no
+1340,970,1,37,office,no
+3470,700,0,37,own business,yes
+2280,770,15,38,own business,no
+3590,70,11,38,shop,yes
+2700,1120,11,42,shop,no
+4780,540,8,38,office,yes
+3090,1250,7,46,shop,no
+3720,620,10,42,own business,yes
+2030,1020,15,45,own business,no
+740,650,2,37,own business,no
+3110,230,9,43,office,yes
+3210,780,3,39,office,no
+3580,1450,1,37,own business,no
+2560,370,11,46,office,no
+1970,290,1,46,office,no
+1720,1260,14,37,shop,no
+3440,570,3,44,office,yes
+3570,770,5,43,own business,yes
+2300,840,2,46,office,no
+2580,870,15,38,shop,no
+2420,1210,1,43,shop,no
+1480,610,3,40,office,no
+3160,760,12,37,shop,yes
+3680,120,3,36,office,yes
+2820,1310,15,40,own business,no
+1860,1010,11,44,shop,no
+2840,500,13,41,office,yes
+4090,270,4,45,own business,yes
+4700,790,3,37,own business,yes
+3220,260,15,44,office,yes
+2370,550,15,40,shop,no
+1410,820,0,39,office,no
+1760,730,14,39,shop,no
+2930,830,9,41,shop,no
+3180,1500,14,46,office,no
+3210,320,12,39,office,yes
+2790,670,4,42,shop,no
+1770,80,11,46,office,no
+1740,1210,14,36,own business,no
+3120,880,15,40,own business,yes
+2340,1390,0,43,own business,no
+4040,990,3,45,own business,no
+1830,710,4,46,own business,no
+4350,790,9,36,shop,yes
+2470,680,1,46,shop,no
+3180,500,2,46,office,yes
+3180,910,4,43,office,no
+2720,630,2,45,office,no
+1390,1230,6,41,own business,no
+2610,1300,11,43,shop,no
+4220,510,15,44,own business,yes
+1980,1040,11,41,shop,no
+1530,650,3,36,shop,no
+2820,370,12,43,shop,yes
+2670,1480,15,39,own business,no
+1970,360,13,45,shop,no
+2400,990,15,43,shop,no
+2620,1140,2,37,shop,no
+2670,1040,13,37,own business,no
+3130,130,11,43,own business,yes
+3570,430,13,40,shop,yes
+3310,1030,12,42,shop,no
+3270,380,8,41,office,yes
+4340,1450,3,42,shop,no
+3880,660,15,46,office,yes
+670,830,7,38,shop,no
+2710,760,9,44,office,no
+1740,650,5,46,shop,no
+2450,700,12,41,shop,no
+3620,1380,1,41,shop,no
+2840,40,1,41,shop,no
+2660,1450,13,42,office,no
+4050,170,11,36,office,yes
+1800,650,12,42,shop,no
+2920,1040,11,37,own business,no
+3440,1200,0,38,shop,no
+3020,990,11,45,shop,yes
+2070,740,6,37,shop,no
+2980,1340,0,45,own business,no
+3650,650,13,42,shop,yes
+3290,370,5,45,shop,yes
+3250,1170,15,38,shop,yes
+3250,850,4,44,shop,no
+3110,200,3,37,own business,yes
+2010,490,0,40,office,no
+2750,130,15,42,shop,yes
+3340,810,5,41,office,yes
+510,220,7,46,own business,no
+3610,1070,0,44,shop,no
+3270,830,0,45,office,no
+2130,1460,0,38,office,no
+2400,20,0,41,own business,no
+2840,1070,2,38,shop,no
+3330,310,1,43,own business,no
+2700,50,3,41,office,yes
+3930,940,8,38,office,yes
+3330,820,15,43,shop,yes
+2370,450,15,38,office,yes
+2620,760,12,44,shop,yes
+3180,80,13,42,shop,yes
+3580,640,3,38,office,yes
+3540,870,15,45,office,yes
+2920,1310,2,44,own business,no
+3120,1270,14,46,own business,no
+2980,1200,4,40,shop,no
+3660,1380,14,45,own business,no
+2210,630,5,40,shop,no
+3480,670,13,38,own business,yes
+1520,10,9,39,office,yes
+3360,690,9,46,shop,yes
+3200,760,13,44,office,yes
+3000,830,11,38,shop,yes
+1290,1430,11,37,own business,no
+4250,120,15,42,own business,yes
+3720,470,10,41,office,yes
+3020,640,10,44,shop,yes
+3370,1240,6,37,office,yes
+2250,980,1,39,office,no
+3410,1210,5,44,shop,no
+4250,150,8,43,own business,yes
+2060,500,1,42,own business,no
+5150,30,12,41,shop,yes
+2650,1390,12,37,office,no
+3660,1080,1,43,own business,no
+2340,540,10,39,shop,yes
+3310,760,1,44,shop,no
+1980,10,1,37,shop,yes
+2470,1180,13,40,office,no
+2820,1380,8,39,own business,no
+2480,390,1,42,office,no
+2810,1050,11,45,shop,no
+3780,770,2,42,shop,no
+1980,1000,2,39,office,no
+2040,860,8,37,office,no
+3040,790,9,45,shop,no
+2550,890,9,39,office,no
+2200,160,4,41,shop,no
+3110,130,12,36,shop,yes
+2550,470,4,41,office,no
+3270,130,11,44,own business,yes
+2970,570,14,42,office,yes
+2840,120,1,42,shop,yes
+2950,250,3,43,office,yes
+3820,1060,8,40,office,no
+4050,40,3,42,shop,yes
+2870,880,11,36,own business,yes
+2180,520,11,46,shop,yes
+1790,1130,15,42,shop,no
+1210,1200,2,41,office,no
+2060,170,12,41,own business,no
+2320,600,15,42,own business,yes
+2960,530,14,41,own business,yes
+1500,960,1,44,office,no
+4140,490,5,45,own business,yes
+3850,970,6,38,shop,yes
+4000,1250,8,36,office,yes
+2590,500,3,41,own business,no
+3200,880,0,46,office,no
+2240,1220,12,46,shop,no
+4240,1480,12,46,office,no
+2030,1300,0,44,office,no
+2590,1460,9,37,shop,no
+4140,1480,9,46,shop,no
+4990,100,11,45,shop,yes
+2930,900,7,36,office,no
+2670,20,15,42,office,yes
+990,140,15,44,office,no
+4370,220,13,46,own business,yes
+3250,1470,7,46,office,no
+1490,1000,3,44,own business,no
+3700,960,3,41,office,no
+3490,70,1,43,office,yes
+2720,650,15,36,shop,yes
+2550,1200,5,44,shop,no
+3580,680,3,42,shop,no
+3190,50,10,39,shop,yes
+3390,550,5,40,shop,yes
+3980,40,0,41,own business,yes
+3950,400,8,44,own business,yes
+3610,1290,12,41,office,no
+3470,1060,1,44,office,no
+1980,400,9,37,office,no
+2110,830,15,46,office,no
+3650,600,13,38,own business,yes
+3520,1050,2,43,own business,no
+3410,670,5,36,shop,no
+3670,1310,7,38,own business,no
+2560,1390,5,45,own business,no
+3450,1280,5,46,own business,no
+2210,190,1,36,shop,no
+3050,420,8,45,shop,yes
+3740,1360,2,37,shop,no
+2460,1410,10,39,office,no
+4560,1430,4,43,office,yes
+3910,20,7,41,own business,yes
+4100,520,5,45,office,yes
+2830,660,8,40,office,yes
+1890,600,6,43,shop,no
+2440,40,11,40,shop,yes
+3440,370,7,43,office,yes
+2780,1420,10,45,office,no
+3580,1360,15,40,own business,yes
+3120,200,4,40,office,yes
+2530,70,14,44,office,yes
+3750,1070,11,37,shop,yes
+4080,260,1,44,own business,yes
+2410,450,9,41,shop,no
+3410,1500,2,39,shop,no
+3130,1320,14,44,own business,yes
+3220,230,8,46,shop,yes
+2920,560,11,36,shop,yes
+2000,610,4,41,own business,no
+4130,90,1,46,own business,yes
+2170,730,5,43,office,no
+2300,290,12,43,own business,yes
+3530,1230,15,40,office,yes
+3140,1330,1,41,own business,no
+2360,930,15,42,office,yes
+2470,330,15,43,own business,no
+2870,780,1,36,office,no
+2650,630,11,43,own business,yes
+3520,1390,10,40,shop,no
+2070,1400,10,38,shop,no
+3290,810,15,44,office,yes
+4220,390,6,41,office,yes
+3160,370,3,45,own business,yes
+2290,290,0,36,office,yes
+2420,670,9,39,office,no
+3030,1080,2,37,shop,no
+2500,50,7,36,shop,yes
+3990,1070,2,41,shop,no
+1530,470,2,37,shop,no
+4310,540,5,40,office,yes
+1380,1500,12,39,office,no
+2970,280,6,41,office,yes
+2130,1130,13,41,shop,no
+3660,590,14,39,shop,yes
+2380,1300,13,38,office,no
+2090,1200,5,36,own business,no
+2730,300,8,40,office,yes
+2670,20,1,44,shop,yes
+1450,1480,4,36,own business,no
+3360,1490,12,38,own business,no
+1090,370,6,40,shop,no
+3940,370,0,45,shop,yes
+2740,1160,6,43,shop,no
+3760,1210,14,40,shop,no
+2520,660,8,40,shop,no
+2370,1100,4,38,shop,no
+3520,1430,10,38,shop,no
+2530,1210,6,42,own business,no
+1760,670,8,46,shop,no
+2930,1300,15,42,office,no
+1900,480,13,38,office,no
+2990,90,5,44,shop,yes
+4100,10,9,45,shop,yes
+3770,1190,8,46,own business,no
+3000,380,14,38,own business,yes
+2870,610,13,43,office,yes
+2750,1050,13,37,own business,no
+2490,30,10,44,shop,yes
+3280,770,3,41,shop,no
+2870,180,4,46,own business,no
+2690,190,3,43,office,yes
+3220,860,12,45,shop,no
+1390,1100,9,40,office,no
+4570,540,8,46,own business,yes
+3500,320,11,41,office,yes
+1880,700,0,42,own business,no
+3090,610,4,42,own business,yes
+2100,740,12,40,own business,no
+2570,1400,14,41,shop,no
+2280,960,13,44,shop,no
+3870,140,6,46,own business,yes
+1460,180,2,37,office,no
+2720,50,5,37,shop,yes
+1680,910,6,41,office,no
+2980,1160,13,40,own business,no
+2750,730,7,36,own business,no
+1870,610,1,37,shop,no
+4150,1340,10,37,shop,no
+4250,40,15,38,own business,yes
+2550,1450,13,39,office,no
+3420,960,15,42,office,no
+2880,1240,2,46,office,no
+3190,1150,14,45,own business,no
+4230,1330,13,40,shop,no
+2790,160,7,39,office,yes
+4430,480,6,39,shop,yes
+2770,900,14,45,office,yes
+2930,440,6,36,shop,yes
+4510,890,7,40,own business,yes
+3220,1350,3,39,own business,no
+1370,1010,2,43,own business,no
+3180,90,12,41,office,yes
+1970,180,13,37,shop,no
+1670,1460,11,39,own business,no
+2250,110,9,42,own business,yes
+3260,1260,0,44,office,no
+2110,1480,3,36,shop,no
+1880,240,11,40,shop,yes
+2700,1060,4,37,office,no
+3320,1210,1,46,own business,no
+2440,1430,9,39,own business,no
+1950,1260,0,36,own business,no
+1260,1120,4,36,office,no
+2380,1160,6,37,shop,no
+3680,1170,2,45,office,no
+3800,140,9,44,own business,yes
+3630,510,4,45,shop,no
+2860,1280,9,42,shop,no
+3100,1110,1,46,shop,no
+4010,1430,0,42,own business,no
+2310,1260,10,38,office,no
+3290,980,3,37,office,no
+1500,800,11,40,shop,no
+3550,160,0,40,shop,yes
+2640,650,4,44,shop,no
+2080,1440,1,43,own business,no
+3620,70,12,39,shop,yes
+2110,1450,4,42,own business,no
+2310,140,14,43,own business,yes
+4230,1150,6,41,shop,yes
+2160,190,14,39,office,no
+2480,470,13,40,own business,no
+2450,460,10,40,office,yes
+3630,530,5,36,office,yes
+1530,1290,7,43,own business,no
+4000,270,13,44,office,yes
+2810,1310,0,46,own business,no
+2750,560,2,46,shop,no
+2280,110,15,44,shop,yes
+2880,1320,0,45,shop,no
+4180,1150,12,39,office,yes
+3170,670,5,39,office,no
+2250,980,3,36,shop,no
+2720,1020,3,41,shop,no
+3430,600,12,46,own business,yes
+3070,820,15,45,own business,yes
+2790,610,0,39,office,no
+3480,720,1,37,office,no
+3290,1050,15,43,own business,yes
+2140,620,13,37,office,no
+1470,610,1,36,shop,no
+3400,1160,13,38,own business,no
+4490,440,1,36,own business,yes
+2340,520,2,44,own business,no
+2890,640,13,43,own business,no
+4080,340,15,41,office,yes
+4390,1310,1,45,office,no
+3050,600,10,40,shop,no
+4000,490,5,40,own business,yes
+3600,90,8,44,office,yes
+2560,340,3,43,office,no
+1380,910,14,42,own business,no
+2270,70,3,43,office,no
+3300,1460,5,37,own business,no
+3340,1490,5,45,office,no
+2600,210,2,42,office,yes
+2310,80,9,37,own business,yes
+1720,630,15,36,office,yes
+1660,400,8,41,shop,no
+2900,250,11,45,own business,yes
+1740,150,15,40,shop,yes
+2990,730,10,44,office,no
+2360,1320,14,39,office,no
+2660,1480,12,39,shop,no
+4700,510,6,40,own business,yes
+3040,600,3,36,own business,yes
+2730,980,10,40,office,no
+2860,580,6,46,shop,no
+1820,1360,12,37,office,no
+4070,1190,5,45,shop,no
+3680,890,1,45,own business,no
+2570,990,13,37,own business,no
+3180,1070,9,39,shop,no
+2460,990,15,36,office,no
+3320,530,11,40,own business,yes
+1930,810,11,41,own business,no
+3210,440,11,42,shop,yes
+4200,430,0,37,shop,yes
+3360,1010,0,43,own business,no
+2530,640,7,42,shop,no
+3760,1260,15,41,office,yes
+4560,330,4,43,own business,yes
+3580,390,0,40,office,yes
+3080,1300,11,37,own business,no
+2360,540,1,40,shop,no
+3350,1460,5,43,own business,no
+4540,200,3,41,shop,yes
+1390,1290,3,41,shop,no
+3780,830,10,38,shop,yes
+3120,810,10,44,own business,no
+4210,800,8,36,own business,yes
+2900,270,2,36,shop,yes
+1270,1160,0,46,office,no
+4590,610,1,42,shop,yes
+2070,940,4,38,own business,no
+3640,960,2,42,own business,no
+2900,1300,3,40,own business,no
+2970,1390,0,44,own business,no
+3110,810,11,41,office,yes
+2560,310,8,39,shop,no
+3150,790,13,39,office,yes
+3250,1500,1,46,office,no
+3640,440,13,40,office,yes
+3100,350,6,38,shop,yes
+3250,1110,2,40,shop,no
+4060,1340,8,45,shop,no
+2280,290,5,40,own business,no
+3060,1070,13,38,own business,no
+3380,1430,2,44,office,no
+3830,850,0,42,shop,no
+2950,1330,13,41,own business,no
+3080,1030,3,41,shop,no
+2720,1000,14,45,shop,no
+3990,200,4,38,shop,yes
+2740,340,12,43,office,yes
+3550,360,9,44,shop,yes
+2920,560,10,41,shop,yes
+3020,190,12,43,shop,yes
+2020,290,8,39,shop,yes
+3050,1230,13,40,office,yes
+2980,390,14,36,office,yes
+1810,90,9,39,own business,no
+2410,250,1,39,office,no
+2640,370,5,42,own business,no
+1780,230,13,42,shop,yes
+2030,500,3,45,shop,no
+4180,440,6,41,own business,yes
+2180,1170,10,39,office,no
+2310,620,10,37,shop,yes
+1880,1140,7,39,own business,yes
+3980,1070,10,42,own business,yes
+3730,500,9,37,own business,yes
+3250,370,6,39,office,yes
+3070,1450,8,41,shop,no
+2610,990,2,38,office,no
+2770,160,13,38,shop,yes
+2460,1150,10,39,office,no
+3530,40,6,39,office,yes
+3550,930,8,43,shop,no
+3730,1310,1,43,own business,no
+4640,80,7,43,office,yes
+3570,840,14,36,shop,yes
+3510,90,13,36,shop,yes
+3800,1240,9,43,own business,yes
+1770,1160,14,38,own business,no
+3000,220,3,43,own business,yes
+1790,490,3,42,office,no
+4260,410,15,46,shop,yes
+2610,740,7,36,office,no
+4420,800,11,46,office,yes
+3850,420,2,44,own business,yes
+2560,1070,0,41,shop,no
+1670,290,9,44,shop,yes
+2100,80,7,36,shop,yes
+3830,1210,7,37,office,no
+2740,240,15,41,own business,yes
+1810,1430,11,46,office,no
+2820,1020,8,40,office,no
+4350,530,14,44,own business,yes
+4290,380,2,42,shop,yes
+2620,650,7,37,own business,no
+3250,290,7,44,own business,yes
+3490,470,15,45,own business,yes
+1820,290,10,46,office,yes
+2570,30,3,39,shop,no
+2680,720,1,44,own business,no
+3320,1120,13,41,office,yes
+2590,1220,11,43,own business,no
+1880,430,9,37,office,no
+3260,1250,14,41,office,yes
+2490,1090,5,40,shop,no
+2020,1060,9,41,shop,no
+2020,700,1,45,own business,no
+2820,790,14,38,own business,yes
+4160,190,8,42,shop,yes
+2860,1290,2,43,shop,no
+3860,980,14,36,office,yes
+1200,550,4,43,office,no
+2330,600,8,39,own business,yes
+1990,640,15,39,shop,no
+2780,630,3,41,shop,no
+3620,260,0,36,office,yes
+2560,340,6,40,own business,yes
+2000,250,4,39,shop,no
+3760,1080,15,41,shop,yes
+2390,70,3,45,own business,yes
+3220,650,11,46,own business,yes
+2470,60,8,42,office,yes
+3410,220,14,41,office,yes
+2690,610,2,37,own business,no
+3640,360,0,46,own business,yes
+3500,280,13,44,own business,yes
+4780,680,0,36,shop,yes
+2940,540,2,42,office,yes
+2220,290,9,45,shop,yes
+2070,420,14,40,office,yes
+2520,210,4,40,office,no
+3300,890,3,38,own business,no
+2430,660,13,45,own business,no
+4220,810,14,44,office,yes
+3160,860,10,46,office,no
+2220,1300,2,37,own business,no
+2630,520,6,41,shop,yes
+2490,840,4,46,own business,no
+3140,450,9,37,shop,no
+2180,440,0,37,own business,no
+4030,600,12,40,own business,yes
+2710,530,12,40,office,yes
+2810,1030,8,36,shop,no
+3740,630,12,41,own business,yes
+2400,80,0,44,own business,yes
+3000,0,13,39,own business,yes
+4430,640,5,46,shop,yes
+3330,610,2,38,office,yes
+3240,890,6,43,own business,no
+2620,510,7,39,own business,yes
+2200,1310,4,40,own business,no
+4400,920,3,46,shop,yes
+2870,1090,8,44,own business,no
+4520,230,1,46,office,yes
+2450,360,11,46,own business,yes
+4000,610,13,40,own business,yes
+2840,920,10,41,own business,no
+3330,270,7,37,own business,yes
+3970,1170,5,37,office,no
+3350,490,12,44,office,yes
+3640,1130,12,42,office,yes
+1750,1000,1,43,own business,no
+2630,130,9,45,shop,yes
+4640,1010,4,36,own business,yes
+2820,1200,7,43,office,no
+3250,1500,3,39,shop,no
+2870,510,2,44,shop,no
+2500,50,14,39,own business,yes
+1800,540,15,41,office,no
+2090,880,7,36,own business,no
+4350,810,2,44,own business,no
+2940,50,5,45,shop,yes
+2050,50,5,42,own business,yes
+2280,660,7,39,own business,no
+3700,1320,10,37,office,yes
+2240,110,5,37,own business,no
+2500,1240,11,45,shop,no
+2110,800,0,46,own business,no
+1990,1320,1,39,shop,no
+4320,530,14,39,office,yes
+2890,1220,14,43,own business,no
+2740,840,11,44,office,yes
+2520,230,15,40,shop,yes
+3570,300,14,44,own business,yes
+3050,1460,13,46,own business,no
+3230,460,4,45,office,yes
+3110,70,10,40,shop,yes
+2710,660,14,43,office,no
+2620,870,8,37,own business,no
+1610,1040,11,40,shop,no
+2610,0,15,40,shop,yes
+4730,280,14,45,shop,yes
+2010,10,11,37,own business,yes
+3000,310,15,46,own business,yes
+3270,960,14,45,shop,yes
+3960,460,7,38,own business,yes
+5130,290,11,40,office,yes
+2680,1140,11,38,shop,no
+2300,800,0,41,own business,no
+3850,960,0,42,own business,no
+3170,1210,3,45,office,no
+4610,360,10,36,shop,yes
+3580,90,10,45,shop,yes
+2460,1000,7,45,own business,no
+2840,1190,13,43,shop,yes
+3340,780,8,45,shop,no
+3400,1210,11,42,office,yes
+2090,540,9,45,shop,no
+1460,1070,9,43,office,no
+1720,790,7,39,shop,yes
+3490,490,1,45,own business,yes
+2880,1010,5,43,shop,no
+1530,180,8,39,own business,no
+2560,750,9,45,shop,no
+1450,1040,5,45,office,no
+2790,1070,9,45,shop,no
+2310,180,8,46,own business,yes
+2550,1120,2,40,shop,no
+2930,160,8,40,office,yes
