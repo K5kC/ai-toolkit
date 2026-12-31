@@ -10,6 +10,8 @@ Viewers land here from video descriptions to grab copy-paste prompts.
 - `tools/` — short runnable code examples, one folder per topic
   (e.g. `tools/count-tokens/`), with per-provider files where it makes sense
   (`claude.py`, `openai.py`, `gemini.py`)
+- `templates/` — files to copy into a project, one folder per template. Name them
+  `*.template.md` so that coding agents working in this repo do not load them
 - Future: `agents/`, `workflows/`
 
 ## Prompt File Format

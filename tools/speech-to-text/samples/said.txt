@@ -1,0 +1,5 @@
+code-walkthrough.mp3 | Now let's go through the code with Java on the left and Python on the right
+two-sum.mp3 | Now let's solve Two Sum
+crystal-clear.wav | Let's look at an example to make this crystal clear
+java-and-python.mp3 | Here is a quick code walkthrough of the algorithm we just talked about with Java code on the left and Python on the right
+welcome-back.mp3 | Hey everyone welcome back to another Java short video
