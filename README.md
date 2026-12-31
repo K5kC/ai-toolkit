@@ -39,7 +39,7 @@ Grab copy-paste system prompts for ChatGPT, Claude, and Gemini. No setup, no flu
 | [approve-tool-calls](tools/approve-tool-calls/) | Make your agent ask before it does something risky |
 | [agent-memory](tools/agent-memory/) | Give your agent a memory that lasts longer than one chat |
 | [score-agent](tools/score-agent/) | Run your agent many times and check what it really did |
-| [mcp-starter](tools/mcp-starter/) | A small MCP server to copy and fill |
+| [mcp-starter](tools/mcp-starter/) | A small MCP server to copy and fill, an agent that uses it, and a sign-in example |
 | [check-mcp-server](tools/check-mcp-server/) | See what an MCP server tells your model, and when it changes |
 | [fake-claude-api](tools/fake-claude-api/) | Test an agent without a key or a bill |
 | [protect-old-files](tools/protect-old-files/) | Stop Claude Code from changing old files |

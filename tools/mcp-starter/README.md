@@ -34,6 +34,30 @@ prompt: Check order A100, then write a short, honest reply about the delay.
 
 The SDK also prints one log line about the unknown order `Z999`. That is expected.
 
+## Let a Model Use It
+
+`agent.py` connects a small model on your own computer to two servers: `server.py`
+and `parcels.py`. The first run downloads Qwen3 0.6B (about 1.5 GB). No API key.
+
+```bash
+uv run agent.py "Has order B200 been sent yet?"
+uv run agent.py "Please stop the parcel of order B200."   # asks you first
+```
+
+```text
+tools: get_order_status, hold_parcel
+model wants: get_order_status {'order_id': 'B200'}
+  result: packing
+answer: The order B200 has not yet been sent.
+```
+
+A model this small sometimes answers without looking. Tools that change something
+only run after you type `y`.
+
+## Add a Sign-In
+
+[sign-in/](sign-in/) has the same shop as a remote server that wants to know who you are.
+
 ## Make It Yours
 
 1. Replace `get_order_status` in `server.py` with your own function. The text in
@@ -43,8 +67,8 @@ The SDK also prints one log line about the unknown order `Z999`. That is expecte
 4. In your AI app's MCP settings, use the command `uv` with the arguments `run`
    and the full path to `server.py`.
 
-There is no sign-in and no check of who is asking. Add both before you put real
-data behind it or share it over a network.
+`server.py` has no sign-in and no check of who is asking. Add both before you put
+real data behind it or share it over a network.
 
 ## Best For
 
