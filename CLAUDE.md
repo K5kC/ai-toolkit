@@ -12,7 +12,10 @@ Viewers land here from video descriptions to grab copy-paste prompts.
   (`claude.py`, `openai.py`, `gemini.py`)
 - `templates/` — files to copy into a project, one folder per template. Name them
   `*.template.md` so that coding agents working in this repo do not load them
+- `claude-sutras/` — code for the Claude video series
 - Future: `agents/`, `workflows/`
+- Deep learning experiments go to the separate `deep-learning-toolkit` repo. Add every new
+  tool to the list in the main `README.md`
 
 ## Prompt File Format
 Each prompt file:
