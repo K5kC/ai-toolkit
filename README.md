@@ -53,6 +53,7 @@ Grab copy-paste system prompts for ChatGPT, Claude, and Gemini. No setup, no flu
 |---|---|
 | [speech-to-text](tools/speech-to-text/) | Turn speech into text, and see what noise does |
 | [ask-a-picture](tools/ask-a-picture/) | Ask a small model about a picture |
+| [first-model](tools/first-model/) | Train your first scikit-learn model, and see how much luck is in one score |
 | [check-fairness](tools/check-fairness/) | See whether a model treats groups alike |
 | [check-drift](tools/check-drift/) | See whether new data still looks like the training data |
 | [explain-prediction](tools/explain-prediction/) | See why a model gave an answer, and what would change it |
